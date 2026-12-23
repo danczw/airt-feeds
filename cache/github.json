@@ -1,0 +1,121 @@
+{
+ "fetched_at": "2026-12-23T16:10:58.550472+00:00",
+ "items": {
+  "MITRE ATLAS releases": [],
+  "garak": [],
+  "PyRIT": [],
+  "promptfoo": [
+   {
+    "title": "0.128.0",
+    "date": "2026-12-13T07:33:50+00:00",
+    "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
+    "text": "## [0.128.0](https://github.com/promptfoo/promptfoo/compare/0.127.0...0.128.0) (2026-12-13) ### \u26a0 BREAKING CHANGES * **deps:** make OpenCode and Docker npm opt-in and harden builds ([#13102](https://github.com/promptfoo/promptfoo/issues/13102)) ### Features * **cli:** support ModelAudit 0.3.0 and SA...",
+    "id": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0"
+   }
+  ],
+  "giskard-oss": [
+   {
+    "title": "giskard-scan v1.1.0",
+    "date": "2026-12-21T10:58:25+00:00",
+    "url": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-scan/v1.1.0",
+    "text": "**Full Changelog**: https://github.com/Giskard-AI/giskard-oss/compare/giskard-checks/v1.1.0...giskard-scan/v1.1.0",
+    "id": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-scan/v1.1.0"
+   },
+   {
+    "title": "giskard-llm v1.0.4",
+    "date": "2026-12-21T10:51:34+00:00",
+    "url": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-llm/v1.0.4",
+    "text": "**Full Changelog**: https://github.com/Giskard-AI/giskard-oss/compare/giskard-core/v1.0.5...giskard-llm/v1.0.4",
+    "id": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-llm/v1.0.4"
+   },
+   {
+    "title": "giskard-core v1.0.5",
+    "date": "2026-12-21T10:49:23+00:00",
+    "url": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-core/v1.0.5",
+    "text": "## What's Changed * ci: disable workflow caches by @Hartorn in https://github.com/Giskard-AI/giskard-oss/pull/2944 * fix(deps): upgrade opentelemetry-api to 1.45.2 (CVE-2026-126360) by @kevinmessiaen in https://github.com/Giskard-AI/giskard-oss/pull/2967 * fix(deps): update pep621 dependencies (majo...",
+    "id": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-core/v1.0.5"
+   },
+   {
+    "title": "giskard-checks v1.1.0",
+    "date": "2026-12-21T10:55:59+00:00",
+    "url": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-checks/v1.1.0",
+    "text": "**Full Changelog**: https://github.com/Giskard-AI/giskard-oss/compare/giskard-agents/v1.1.0...giskard-checks/v1.1.0",
+    "id": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-checks/v1.1.0"
+   },
+   {
+    "title": "giskard-agents v1.1.0",
+    "date": "2026-12-21T10:53:52+00:00",
+    "url": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-agents/v1.1.0",
+    "text": "**Full Changelog**: https://github.com/Giskard-AI/giskard-oss/compare/giskard-llm/v1.0.4...giskard-agents/v1.1.0",
+    "id": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-agents/v1.1.0"
+   }
+  ],
+  "inspect_evals": [
+   {
+    "title": "fix(livecodebench_pro): raise when the judge service call fails (#2740)",
+    "date": "2026-12-14T07:06:45+00:00",
+    "url": "https://github.com/UKGovernmentBEIS/inspect_evals/commit/4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "text": "",
+    "id": "4a585c76ec67397e99b6331ef4aad1dd2060bb74"
+   },
+   {
+    "title": "Register submission: Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots (closes #3002) (#3003)",
+    "date": "2026-12-14T07:01:56+00:00",
+    "url": "https://github.com/UKGovernmentBEIS/inspect_evals/commit/ba12ca53f5ce3c45cbb42bb715c5ef7111c3a84d",
+    "text": "",
+    "id": "ba12ca53f5ce3c45cbb42bb715c5ef7111c3a84d"
+   }
+  ],
+  "Awesome-Jailbreak-on-LLMs": [
+   {
+    "title": "Merge pull request #69 from navingate/add-astroware",
+    "date": "2026-12-23T09:07:01+00:00",
+    "url": "https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs/commit/49e383b446ebeae2016814318cab5d7a6156377e",
+    "text": "",
+    "id": "49e383b446ebeae2016814318cab5d7a6156377e"
+   },
+   {
+    "title": "Merge pull request #70 from CURRENTF/codex/ssrft-defense",
+    "date": "2026-12-23T09:06:44+00:00",
+    "url": "https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs/commit/bb842845c1de20058eecb1bb75f88686835edb1d",
+    "text": "",
+    "id": "bb842845c1de20058eecb1bb75f88686835edb1d"
+   },
+   {
+    "title": "Add SSRFT to learning-based jailbreak defenses",
+    "date": "2026-12-13T08:32:26+00:00",
+    "url": "https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs/commit/99e18355dd70ce28be5bb4fd93cc44352c338bc9",
+    "text": "",
+    "id": "99e18355dd70ce28be5bb4fd93cc44352c338bc9"
+   }
+  ],
+  "Awesome-LM-SSP": [],
+  "Pliny L1B3RT4S": [],
+  "Pliny CL4R1T4S": [
+   {
+    "title": "Create CLAUDE-OPUS-5.6-WEB.txt",
+    "date": "2026-12-21T23:34:54+00:00",
+    "url": "https://github.com/elder-plinius/CL4R1T4S/commit/88ac4314652c04cbe9fcc970415520e0a60e5f2f",
+    "text": "",
+    "id": "88ac4314652c04cbe9fcc970415520e0a60e5f2f"
+   }
+  ],
+  "GHSA AI packages": [
+   {
+    "title": "vllm: Oversized images can exhaust server memory and disrupt service",
+    "date": "2026-12-16T18:30:48+00:00",
+    "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+    "text": "## Summary The vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected. ## Details The loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing a v...",
+    "id": "GHSA-v267-gpq6-pvhv"
+   },
+   {
+    "title": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+    "date": "2026-12-16T18:29:17+00:00",
+    "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+    "text": "## Summary An explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires. ## Details The frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlier text-length check, ...",
+    "id": "GHSA-984c-w4rc-mv87"
+   }
+  ]
+ },
+ "errors": {}
+}
