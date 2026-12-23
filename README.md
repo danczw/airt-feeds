@@ -15,3 +15,7 @@ Cloud scheduled task at claude.ai/code/routines on this repo:
 ```
 
 A source added to `feeds.yaml` needs its host added here and in the task's allowed domains.
+
+## Email
+
+`.github/workflows/release-digest.yml` publishes each new digest as a GitHub release. Watch > Custom > Releases on this repo sends it by email.

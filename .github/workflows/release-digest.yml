@@ -1,0 +1,27 @@
+name: release digest
+
+on:
+  push:
+    branches: [main]
+    paths: ["digests/*.md"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: publish a release per new digest
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git diff --name-only --diff-filter=A "$BEFORE" HEAD -- 'digests/*.md' | while read -r f; do
+            tag=$(basename "$f" .md)
+            gh release view "$tag" >/dev/null 2>&1 && continue
+            gh release create "$tag" --title "AIRT digest $tag" --notes-file "$f"
+          done
