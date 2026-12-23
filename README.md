@@ -1,6 +1,6 @@
 # airt-feeds
 
-Weekly digest of new AI red-teaming attack techniques from public feeds. Sources: `feeds.yaml`. Procedure: `.claude/skills/airt-feeds/SKILL.md`. Fetching: `scripts/fetch.py`. Output: `digests/YYYY-Www.md` (ISO week); `state.json` holds the last run.
+Weekly digest of new AI red-teaming attack techniques from public feeds. Sources: `feeds.yaml`. Procedure: `.claude/skills/airt-feeds/SKILL.md`. Fetching: `scripts/fetch.py`. Output: `digests/YYYY-Www.md` (ISO week) and `catalog.jsonl`, one tagged JSON line per technique and paper, read by airt-kit's `airt_context` filter; `state.json` holds the last run.
 
 The cloud run can't read other GitHub repos, so `.github/workflows/prefetch.yml` fetches the `type: github` sources Mondays 05:30 UTC into `cache/github.json`.
 
