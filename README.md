@@ -1,0 +1,17 @@
+# airt-feeds
+
+Monthly digest of new AI red-teaming attack techniques from public feeds. Sources: `feeds.yaml`. Procedure: `.claude/skills/airt-feeds/SKILL.md`. Output: `digests/YYYY-MM.md`; `state.json` holds the last run.
+
+## Scheduled task
+
+Cloud scheduled task at claude.ai/code/routines on this repo:
+
+- Cron: `0 6 1 * *`
+- Prompt: `Run the airt-feeds skill and push to main.`
+- Network: Limited, plus these allowed domains:
+
+```
+0din.ai adversa.ai api.github.com blog.trailofbits.com buttondown.com deepmind.google embracethered.com export.arxiv.org feeds.feedburner.com genai.owasp.org github.com hnrss.org incidentdatabase.ai openai.com portswigger.net pypi.org raw.githubusercontent.com rss.beehiiv.com security.googleblog.com simonwillison.net thehackernews.com unit42.paloaltonetworks.com www.knostic.ai www.lakera.ai www.microsoft.com zenity.io
+```
+
+A source added to `feeds.yaml` needs its host added here and in the task's allowed domains.
