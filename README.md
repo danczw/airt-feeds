@@ -1,12 +1,12 @@
 # airt-feeds
 
-Monthly digest of new AI red-teaming attack techniques from public feeds. Sources: `feeds.yaml`. Procedure: `.claude/skills/airt-feeds/SKILL.md`. Output: `digests/YYYY-MM.md`; `state.json` holds the last run.
+Weekly digest of new AI red-teaming attack techniques from public feeds. Sources: `feeds.yaml`. Procedure: `.claude/skills/airt-feeds/SKILL.md`. Output: `digests/YYYY-Www.md` (ISO week); `state.json` holds the last run.
 
 ## Scheduled task
 
 Cloud scheduled task at claude.ai/code/routines on this repo:
 
-- Cron: `0 6 1 * *`
+- Cron: `0 6 * * 1` (Mondays 06:00 UTC)
 - Prompt: `Run the airt-feeds skill and push to main.`
 - Network: Limited, plus these allowed domains:
 
