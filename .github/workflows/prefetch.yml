@@ -1,0 +1,27 @@
+name: prefetch github sources
+
+# The Claude cloud run can't reach other GitHub repos, so this fetches them first.
+on:
+  schedule:
+    - cron: "30 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prefetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv run scripts/fetch.py --github
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: commit cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cache/github.json
+          git commit -m "chore: prefetch github sources"
+          git push

@@ -1,6 +1,8 @@
 # airt-feeds
 
-Weekly digest of new AI red-teaming attack techniques from public feeds. Sources: `feeds.yaml`. Procedure: `.claude/skills/airt-feeds/SKILL.md`. Output: `digests/YYYY-Www.md` (ISO week); `state.json` holds the last run.
+Weekly digest of new AI red-teaming attack techniques from public feeds. Sources: `feeds.yaml`. Procedure: `.claude/skills/airt-feeds/SKILL.md`. Fetching: `scripts/fetch.py`. Output: `digests/YYYY-Www.md` (ISO week); `state.json` holds the last run.
+
+The cloud run can't read other GitHub repos, so `.github/workflows/prefetch.yml` fetches the `type: github` sources Mondays 05:30 UTC into `cache/github.json`.
 
 ## Scheduled task
 
@@ -11,10 +13,10 @@ Cloud scheduled task at claude.ai/code/routines on this repo:
 - Network: Limited, plus these allowed domains:
 
 ```
-0din.ai adversa.ai api.github.com blog.trailofbits.com buttondown.com deepmind.google embracethered.com export.arxiv.org feeds.feedburner.com genai.owasp.org github.com hnrss.org incidentdatabase.ai openai.com portswigger.net pypi.org raw.githubusercontent.com rss.beehiiv.com security.googleblog.com simonwillison.net thehackernews.com unit42.paloaltonetworks.com www.knostic.ai www.lakera.ai www.microsoft.com zenity.io
+0din.ai adversa.ai blog.trailofbits.com buttondown.com deepmind.google embracethered.com export.arxiv.org feeds.feedburner.com genai.owasp.org hnrss.org incidentdatabase.ai openai.com portswigger.net pypi.org raw.githubusercontent.com rss.beehiiv.com security.googleblog.com simonwillison.net thehackernews.com unit42.paloaltonetworks.com www.knostic.ai www.lakera.ai www.microsoft.com zenity.io
 ```
 
-A source added to `feeds.yaml` needs its host added here and in the task's allowed domains.
+A non-GitHub source added to `feeds.yaml` needs its host added here and in the task's allowed domains.
 
 ## Email
 
