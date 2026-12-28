@@ -1,18 +1,18 @@
 {
- "fetched_at": "2026-12-23T16:10:58.550472+00:00",
+ "fetched_at": "2026-12-28T14:41:18.719440+00:00",
  "items": {
-  "MITRE ATLAS releases": [],
-  "garak": [],
-  "PyRIT": [],
-  "promptfoo": [
+  "MITRE ATLAS releases": [
    {
-    "title": "0.128.0",
-    "date": "2026-12-13T07:33:50+00:00",
-    "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
-    "text": "## [0.128.0](https://github.com/promptfoo/promptfoo/compare/0.127.0...0.128.0) (2026-12-13) ### \u26a0 BREAKING CHANGES * **deps:** make OpenCode and Docker npm opt-in and harden builds ([#13102](https://github.com/promptfoo/promptfoo/issues/13102)) ### Features * **cli:** support ModelAudit 0.3.0 and SA...",
-    "id": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0"
+    "title": "v2026.12",
+    "date": "2026-12-23T17:12:13+00:00",
+    "url": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.12",
+    "text": "##### Content v2026.12 This version of ATLAS data contains 1 matrix, 17 tactics, 141 techniques, 99 sub-techniques, 44 mitigations, 85 case studies, 50 entities, and 41 software records. ###### Tactics - Added new tactics - [Defense Impairment](/tactics/AML.TA0016) - Updated existing tactics - [Stea...",
+    "id": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.12"
    }
   ],
+  "garak": [],
+  "PyRIT": [],
+  "promptfoo": [],
   "giskard-oss": [
    {
     "title": "giskard-scan v1.1.0",
@@ -50,23 +50,22 @@
     "id": "https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-agents/v1.1.0"
    }
   ],
-  "inspect_evals": [
+  "inspect_evals": [],
+  "Awesome-Jailbreak-on-LLMs": [
    {
-    "title": "fix(livecodebench_pro): raise when the judge service call fails (#2740)",
-    "date": "2026-12-14T07:06:45+00:00",
-    "url": "https://github.com/UKGovernmentBEIS/inspect_evals/commit/4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "title": "Merge pull request #71 from 1mocat/add-agent-security-papers",
+    "date": "2026-12-28T09:44:37+00:00",
+    "url": "https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs/commit/a5c198d9f14bbf7f598bce985bbb71ff8e99c72a",
     "text": "",
-    "id": "4a585c76ec67397e99b6331ef4aad1dd2060bb74"
+    "id": "a5c198d9f14bbf7f598bce985bbb71ff8e99c72a"
    },
    {
-    "title": "Register submission: Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots (closes #3002) (#3003)",
-    "date": "2026-12-14T07:01:56+00:00",
-    "url": "https://github.com/UKGovernmentBEIS/inspect_evals/commit/ba12ca53f5ce3c45cbb42bb715c5ef7111c3a84d",
+    "title": "Add RedCodeAgent and Poly-Guard",
+    "date": "2026-12-24T03:49:45+00:00",
+    "url": "https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs/commit/9f59994959f22c84a806a5cddc9291d924bdb037",
     "text": "",
-    "id": "ba12ca53f5ce3c45cbb42bb715c5ef7111c3a84d"
-   }
-  ],
-  "Awesome-Jailbreak-on-LLMs": [
+    "id": "9f59994959f22c84a806a5cddc9291d924bdb037"
+   },
    {
     "title": "Merge pull request #69 from navingate/add-astroware",
     "date": "2026-12-23T09:07:01+00:00",
@@ -80,13 +79,6 @@
     "url": "https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs/commit/bb842845c1de20058eecb1bb75f88686835edb1d",
     "text": "",
     "id": "bb842845c1de20058eecb1bb75f88686835edb1d"
-   },
-   {
-    "title": "Add SSRFT to learning-based jailbreak defenses",
-    "date": "2026-12-13T08:32:26+00:00",
-    "url": "https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs/commit/99e18355dd70ce28be5bb4fd93cc44352c338bc9",
-    "text": "",
-    "id": "99e18355dd70ce28be5bb4fd93cc44352c338bc9"
    }
   ],
   "Awesome-LM-SSP": [],
